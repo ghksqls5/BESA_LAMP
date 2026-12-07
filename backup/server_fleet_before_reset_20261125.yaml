@@ -1,0 +1,45 @@
+# Board inventory.
+#
+# Board names must stay vesa-lamp1..64 for now: the firmware rejects any other
+# name ("ERROR usage: NAME vesa-lamp<1..64>", checked 2026-10-29) and the shared
+# WSS certificate SAN lists only those. Renaming to besa-lampN needs a firmware
+# change; the server already accepts besa- names (device.py, controller.py).
+# Older note: names are fixed to vesa-lamp1..64 by the
+# certificate SAN, which the AC boards share with the ESP32-S3-Relay-6CH ones.
+# Give AC boards a number range no 6CH board uses. Everything meaningful about
+# a board lives here instead of in the name: where it is, and what each relay
+# channel drives.
+#
+# Boards not listed here still work -- they show up with known: false and their
+# channels are addressable by number ("1".."2") instead of by alias.
+
+boards:
+  vesa-lamp1:
+    label: "1번 램프"
+    channels:
+      1: lamp1     # 램프+부저는 1·2번 채널을 같이 켜야 동작 (RCS는 둘 다 켬)
+      2: lamp2
+
+  vesa-lamp2:
+    label: "2번 램프"
+    channels:
+      1: lamp1     # 램프+부저는 1·2번 채널을 같이 켜야 동작 (RCS는 둘 다 켬)
+      2: lamp2
+
+  vesa-lamp3:
+    label: "3번 램프"
+    channels:
+      1: lamp1     # 램프+부저는 1·2번 채널을 같이 켜야 동작 (RCS는 둘 다 켬)
+      2: lamp2
+
+  vesa-lamp4:
+    label: "4번 램프"
+    channels:
+      1: lamp1     # 램프+부저는 1·2번 채널을 같이 켜야 동작 (RCS는 둘 다 켬)
+      2: lamp2
+
+  vesa-lamp5:
+    label: "5번 램프"
+    channels:
+      1: lamp1     # 램프+부저는 1·2번 채널을 같이 켜야 동작 (RCS는 둘 다 켬)
+      2: lamp2

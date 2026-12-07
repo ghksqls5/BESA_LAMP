@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+build/
+*.bin
+*.elf
+*.map
+.vscode/
+desktop.ini
